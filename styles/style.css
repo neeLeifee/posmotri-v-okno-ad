@@ -53,6 +53,7 @@ ol {
 
 .content {
   display: flex;
+  align-items: flex-end;
   gap: 30px;
   width: 1140px;
   margin: 133px auto;
@@ -180,6 +181,7 @@ ol {
 }
 
 .content__list-container {
+  position: relative;
   display: flex;
   flex-direction: column;
   width: 399px;
